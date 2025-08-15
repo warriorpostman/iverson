@@ -1,0 +1,16 @@
+@keyframes textFlip {
+    from {
+        transform: rotateX(180deg);
+    }
+    to {
+        transform: rotateX(0deg);
+    }
+}
+
+.cool-display-value {
+    margin-left: 12px;
+    font-weight: bold;
+    font-size: 24px;
+    animation-timing-function: ease-out;
+    animation: textFlip 1.25s;
+}

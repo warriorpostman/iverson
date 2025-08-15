@@ -1,0 +1,9 @@
+.state-with-props {
+    flex: 1;
+    background-color: lightblue;
+}
+
+.state-with-props p {
+    font-size: 16px;
+    color: darkblue;
+}

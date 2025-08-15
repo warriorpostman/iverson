@@ -1,0 +1,10 @@
+.state-with-drilled-props {
+    background-color: lightcoral;
+}
+
+.state-with-drilled-props > p {
+    padding: 8px;
+    margin: 4px;
+    font-size: 14px;
+    text-wrap: wrap;
+}

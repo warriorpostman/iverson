@@ -1,0 +1,14 @@
+
+.state-container {
+    border: solid 1px gray;
+    border-radius: 4px;
+    padding: 8px;
+    margin: 8px;
+}
+
+.all-states {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+}
