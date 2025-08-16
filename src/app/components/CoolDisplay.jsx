@@ -8,7 +8,9 @@ const CoolDisplay = ({ value }) => {
     // Setting key triggers re-render to 
     // trigger (bully) CSS animation to execute
     return (
-        <span key={value} className="cool-display-value">{value}</span>
+        <div key={value} className="cool-display-value">
+            {value}
+        </div>
     );
 }
 

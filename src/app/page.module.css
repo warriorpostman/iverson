@@ -7,27 +7,37 @@
   --button-secondary-hover: #f2f2f2;
 
   display: block;
-  /* grid-template-rows: 20px 800px 20px; */
-  /* gap: 64px; */
   align-items: center;
   justify-items: center;
   min-height: 100svh;
-  padding: 40px;
   font-family: var(--font-geist-sans);
+}
+
+.page > .main {
+  margin: 32px;
 }
 
 .page > .main > .container { 
   border: solid 1px green;
-  display: flex;
+  /* display: flex; */
 }
 
 .page > .main > .container:first-child {
-  flex: 10%;
+  /* flex: 10%; */
 }
 
 .page > .main > .container:last-child {
   flex-basis: 85%;
 }
+
+.page > .main > .container p {
+  background-color: lightgray;
+  margin: 8px 8px 8px 16px;
+  border-radius: 4px;
+  padding: 8px;
+}
+
+
 
 @media (prefers-color-scheme: dark) {
   .page {
@@ -78,6 +88,7 @@
 .footer img {
   flex-shrink: 0;
 }
+
 
 /* Enable hover only on non-touch devices */
 @media (hover: hover) and (pointer: fine) {

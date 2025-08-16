@@ -1,4 +1,3 @@
-
 .state-container {
     border: solid 1px gray;
     border-radius: 4px;
@@ -10,5 +9,9 @@
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 8px;
+}
+.all-states > div {
+    flex-basis: 40%;
+
 }

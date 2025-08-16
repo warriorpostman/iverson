@@ -10,10 +10,11 @@ const GrandChildContextConsumer = () => {
     console.log('GrandChildContextConsumer rendered with value:', value);
 
     return (
-        <div className="grand-child">
+        <div className="state-container grand-child">
             <h3>Grandchild Component</h3>
-            <p>Current Counter Value from Context: 
-            </p>
+            <span>
+                Current Counter Value from Context: 
+            </span>
             <CoolDisplay value={value} />
         </div>
     );

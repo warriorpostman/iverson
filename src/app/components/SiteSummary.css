@@ -1,0 +1,23 @@
+.site-summary {
+    /* max-height: 128px; */
+    /* width: 100%; */
+}
+
+.site-summary ul {
+    /* generate CSS to make the ul element wrap and in the horizontal direction */
+    display: flex;
+    flex-wrap: wrap;
+    list-style: circle;
+    margin-left: 8px;
+    padding: 0;
+}
+
+.site-summary li {
+    /* style the list items */
+    margin: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: #f0f0f0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+
+}

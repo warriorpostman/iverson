@@ -40,8 +40,14 @@ const UserFetcher = () => {
     }
     
     return (
-        <div className="user-fetcher">
-            <p>Instrumenting a <code>useEffect</code> hook to fetch a user info from web service.</p>
+        <div className="state-container user-fetcher">
+            <p className="react-explainer">
+                Here we're instrumenting a <code>useEffect</code> hook to 
+                fetch a user info from web service. It's not the most intuitively 
+                named hook, but as the docs say, it's intended for synchronizing 
+                your React app with an external system, typically your backend 
+                web services.
+            </p>
             <div>First Name: {user.firstName}</div>
             <div>Last Name: {user.lastName}</div>
             <div>Id: {user.id}</div>

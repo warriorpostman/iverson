@@ -1,13 +1,14 @@
 @keyframes textFlip {
     from {
-        transform: rotateX(180deg);
+        transform: rotateY(180deg);
     }
     to {
-        transform: rotateX(0deg);
+        transform: rotateY(0deg);
     }
 }
 
 .cool-display-value {
+    width: 50%;
     margin-left: 12px;
     font-weight: bold;
     font-size: 24px;
