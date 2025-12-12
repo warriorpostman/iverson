@@ -5,6 +5,8 @@ import StateWithContext from "./components/StateWithContext";
 import UserFetcher from "./components/UserFetcher";
 import UseRefComponent from "./components/UseRefComponent";
 import SiteSummary from "./components/SiteSummary";
+import MemoizedComponent from "./components/MemoizedComponent";
+import MemoParent from "./components/MemoParent";
 
 export default function Home() {
   return (
@@ -19,7 +21,8 @@ export default function Home() {
             <StateWithContext />
             <UserFetcher />
             <UseRefComponent />
-
+            {/* <MemoParent /> */}
+            {/* <MemoizedComponent num1={91} num2={98} /> */}
           </div>
         </div>
       </main>
